@@ -1,0 +1,9 @@
+{
+  "name": "Examix AI Study Assistant",
+  "short_name": "Examix",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070D0A",
+  "theme_color": "#070D0A",
+  "icons": []
+}

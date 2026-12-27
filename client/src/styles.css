@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, sans-serif; background: #070d0a; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: #070d0a; color: #f8fafc; }
+button, input { font: inherit; }
+.glass { background: rgba(15,26,20,.82); border: 1px solid rgba(52,211,153,.13); backdrop-filter: blur(18px); }
+.emerald-gradient { background: linear-gradient(135deg,#10b981,#34d399); }
+.safe-bottom { padding-bottom: max(1rem, env(safe-area-inset-bottom)); }
+.examix-markdown { font-size: .875rem; line-height: 1.65; overflow-wrap: anywhere; }
+.examix-markdown > :first-child { margin-top: 0; }
+.examix-markdown > :last-child { margin-bottom: 0; }
+.examix-markdown h2 { margin: 1.25rem 0 .65rem; font-size: 1.25rem; line-height: 1.3; font-weight: 700; color: #34d399; }
+.examix-markdown h3 { margin: 1rem 0 .5rem; font-size: 1.05rem; font-weight: 700; }
+.examix-markdown p { margin: .55rem 0; color: #cbd5e1; }
+.examix-markdown ul, .examix-markdown ol { margin: .55rem 0; padding-left: 1.35rem; }
+.examix-markdown ul { list-style: disc; }
+.examix-markdown ol { list-style: decimal; }
+.examix-markdown li { margin: .25rem 0; color: #cbd5e1; }
+.examix-markdown strong { color: #f8fafc; }
+.examix-markdown table { width: 100%; margin: .75rem 0; border-collapse: collapse; display: block; overflow-x: auto; }
+.examix-markdown th, .examix-markdown td { border: 1px solid rgba(148,163,184,.25); padding: .45rem .55rem; text-align: left; vertical-align: top; }
+.examix-markdown th { color: #34d399; background: rgba(16,185,129,.08); }
+.examix-markdown blockquote { margin: .75rem 0; border-left: 3px solid #34d399; padding-left: .75rem; color: #94a3b8; }
+.examix-markdown code { border-radius: .35rem; background: rgba(148,163,184,.12); padding: .1rem .25rem; }
