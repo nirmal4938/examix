@@ -47,7 +47,16 @@ export function createApp() {
     if (fs.existsSync(clientDirectory)) {
       app.use(express.static(clientDirectory));
       app.use((_request, response, next) => {
-        if (_request.method === "GET" && _request.accepts("html")) {
+        const accept = _request.headers.accept ?? "";
+        const isAsset = path.extname(_request.path) !== "";
+        const isApiOrSocket =
+          _request.path.startsWith("/api") || _request.path.startsWith("/socket.io");
+        if (
+          _request.method === "GET" &&
+          accept.includes("text/html") &&
+          !isAsset &&
+          !isApiOrSocket
+        ) {
           response.sendFile(path.join(clientDirectory, "index.html"));
           return;
         }
